@@ -1,0 +1,12 @@
+<map id="task2a/include/PrimaryGeneratorAction.hh" name="task2a/include/PrimaryGeneratorAction.hh">
+<area shape="rect" id="node1" title="Defines mandatory user class PrimaryGeneratorAction." alt="" coords="217,5,427,47"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VUserPrimaryGeneratorAction_8hh.html" title=" " alt="" coords="5,95,236,121"/>
+<area shape="rect" id="node3" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4ParticleGun_8hh.html" title=" " alt="" coords="260,95,384,121"/>
+<area shape="rect" id="node10" title=" " alt="" coords="409,95,475,121"/>
+<area shape="rect" id="node4" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$globals_8hh.html" title=" " alt="" coords="409,319,489,345"/>
+<area shape="rect" id="node5" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VPrimaryGenerator_8hh.html" title=" " alt="" coords="57,169,224,196"/>
+<area shape="rect" id="node6" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4ThreeVector_8hh.html" title=" " alt="" coords="319,244,445,271"/>
+<area shape="rect" id="node7" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4ParticleDefinition_8hh.html" title=" " alt="" coords="571,244,724,271"/>
+<area shape="rect" id="node8" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4PrimaryVertex_8hh.html" title=" " alt="" coords="489,169,627,196"/>
+<area shape="rect" id="node9" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4ParticleMomentum_8hh.html" title=" " alt="" coords="299,169,465,196"/>
+</map>

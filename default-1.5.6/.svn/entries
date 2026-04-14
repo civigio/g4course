@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wc-entries
+   xmlns="svn:">
+<entry
+   committed-rev="127"
+   name=""
+   committed-date="2010-02-10T11:12:34.943468Z"
+   url="https://svn.cern.ch/reps/g4course2010/CERNtutorial/doxyconfig/default-1.5.6"
+   last-author="gunter"
+   kind="dir"
+   uuid="4525493e-7705-40b1-a816-d608a930855b"
+   revision="337"/>
+<entry
+   committed-rev="127"
+   name="Doxyheader.html"
+   text-time="2010-02-19T07:49:36.000000Z"
+   committed-date="2010-02-10T11:12:34.943468Z"
+   checksum="0a0673817e3592da8199f98ffcf56979"
+   last-author="gunter"
+   kind="file"
+   prop-time="2010-02-19T07:49:36.000000Z"/>
+<entry
+   committed-rev="127"
+   name="Doxyfooter.html"
+   text-time="2010-02-19T07:49:36.000000Z"
+   committed-date="2010-02-10T11:12:34.943468Z"
+   checksum="ca05df2a35b2e5623e7500ac525063f5"
+   last-author="gunter"
+   kind="file"
+   prop-time="2010-02-19T07:49:36.000000Z"/>
+<entry
+   committed-rev="127"
+   name="doxystyle.css"
+   text-time="2010-02-19T07:49:36.000000Z"
+   committed-date="2010-02-10T11:12:34.943468Z"
+   checksum="0aab40017bb5349512c07b4fda3dffd7"
+   last-author="gunter"
+   kind="file"
+   prop-time="2010-02-19T07:49:36.000000Z"/>
+</wc-entries>

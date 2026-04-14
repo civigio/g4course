@@ -1,0 +1,18 @@
+<map id="SiDigitizer" name="SiDigitizer">
+<area shape="rect" id="node1" title="Simulation of the digitization process." alt="" coords="673,249,753,276"/>
+<area shape="rect" id="node10" href="$classSiDigitizerMessenger.html" title=" " alt="" coords="955,141,1099,168"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4VDigitizerModule.html" title=" " alt="" coords="305,124,441,151"/>
+<area shape="rect" id="node3" href="$classNoiseGenerator.html" title="simulates electronic noise This class simulates gaussian noise around 0" alt="" coords="316,175,429,201"/>
+<area shape="rect" id="node4" title=" " alt="" coords="31,137,137,164"/>
+<area shape="rect" id="node5" title=" " alt="" coords="45,227,123,253"/>
+<area shape="rect" id="node16" href="$classMeV2ChargeConverter.html" title="MeV to Q converter." alt="" coords="296,288,449,315"/>
+<area shape="rect" id="node6" href="$classCrosstalkGenerator.html" title="Crosstalk generator." alt="" coords="305,339,440,365"/>
+<area shape="rect" id="node7" href="/home/gcividini/MC/CERNtutorial/doxyconfig/clhep.tag$classCLHEP_1_1HepSymMatrix.html" title=" " alt="" coords="5,304,163,331"/>
+<area shape="rect" id="node8" title=" " alt="" coords="54,355,114,381"/>
+<area shape="rect" id="node9" title=" " alt="" coords="65,405,103,432"/>
+<area shape="rect" id="node11" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UImessenger.html" title=" " alt="" coords="655,5,772,32"/>
+<area shape="rect" id="node12" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UIcmdWithADoubleAndUnit.html" title=" " alt="" coords="613,56,813,83"/>
+<area shape="rect" id="node13" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UIdirectory.html" title=" " alt="" coords="662,107,765,133"/>
+<area shape="rect" id="node14" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UIcmdWithADouble.html" title=" " alt="" coords="637,179,790,205"/>
+<area shape="rect" id="node15" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4String.html" title=" " alt="" coords="336,389,409,416"/>
+</map>

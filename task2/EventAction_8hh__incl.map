@@ -1,0 +1,12 @@
+<map id="task2a/include/EventAction.hh" name="task2a/include/EventAction.hh">
+<area shape="rect" id="node1" title="User&#39;s EventAction." alt="" coords="285,5,483,32"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4UserEventAction_8hh.html" title=" " alt="" coords="5,80,160,107"/>
+<area shape="rect" id="node3" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4String_8hh.html" title=" " alt="" coords="184,80,275,107"/>
+<area shape="rect" id="node5" href="$NoiseGenerator_8hh.html" title="Brief simulates electronic noise." alt="" coords="493,80,624,107"/>
+<area shape="rect" id="node7" href="$CrosstalkGenerator_8hh.html" title="Define crosstalk simulation." alt="" coords="649,80,799,107"/>
+<area shape="rect" id="node10" href="$MeV2ChargeConverter_8hh.html" title="Converts energy deposit (hits) to charge (digits)." alt="" coords="299,80,469,107"/>
+<area shape="rect" id="node4" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4Types_8hh.html" title=" " alt="" coords="339,155,429,181"/>
+<area shape="rect" id="node6" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$Randomize_8hh.html" title=" " alt="" coords="507,155,610,181"/>
+<area shape="rect" id="node8" href="/home/gcividini/MC/CERNtutorial/doxyconfig/clhep.tag$SymMatrix_8h.html" title=" " alt="" coords="634,155,814,181"/>
+<area shape="rect" id="node9" href="/home/gcividini/MC/CERNtutorial/doxyconfig/clhep.tag$Vector_8h.html" title=" " alt="" coords="839,155,996,181"/>
+</map>

@@ -1,0 +1,10 @@
+<map id="DetectorConstruction" name="DetectorConstruction">
+<area shape="rect" id="node1" title=" " alt="" coords="337,292,481,319"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4VUserDetectorConstruction.html" title=" " alt="" coords="5,5,204,32"/>
+<area shape="rect" id="node3" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4Material.html" title=" " alt="" coords="62,113,147,140"/>
+<area shape="rect" id="node4" title=" " alt="" coords="66,241,143,268"/>
+<area shape="rect" id="node5" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4MaterialPropertiesTable.html" title=" " alt="" coords="17,292,193,319"/>
+<area shape="rect" id="node6" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4VPhysicalVolume.html" title=" " alt="" coords="34,343,175,369"/>
+<area shape="rect" id="node7" title=" " alt="" coords="78,393,131,420"/>
+<area shape="rect" id="node8" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4LogicalVolume.html" title=" " alt="" coords="42,444,167,471"/>
+</map>

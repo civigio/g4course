@@ -1,0 +1,15 @@
+<map id="task2a/include/SensitiveDetector.hh" name="task2a/include/SensitiveDetector.hh">
+<area shape="rect" id="node1" title="Defines SensitiveDetector class." alt="" coords="543,5,707,47"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VSensitiveDetector_8hh.html" title=" " alt="" coords="355,95,523,121"/>
+<area shape="rect" id="node12" href="$SiHit_8hh.html" title="Define user class SiHit." alt="" coords="873,95,941,121"/>
+<area shape="rect" id="node3" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VHit_8hh.html" title=" " alt="" coords="787,169,869,196"/>
+<area shape="rect" id="node4" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4Step_8hh.html" title=" " alt="" coords="49,244,132,271"/>
+<area shape="rect" id="node6" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4HCofThisEvent_8hh.html" title=" " alt="" coords="272,169,416,196"/>
+<area shape="rect" id="node8" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VReadOutGeometry_8hh.html" title=" " alt="" coords="25,169,197,196"/>
+<area shape="rect" id="node9" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4TouchableHistory_8hh.html" title=" " alt="" coords="156,244,313,271"/>
+<area shape="rect" id="node10" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4CollectionNameVector_8hh.html" title=" " alt="" coords="440,169,627,196"/>
+<area shape="rect" id="node11" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VSDFilter_8hh.html" title=" " alt="" coords="651,169,763,196"/>
+<area shape="rect" id="node5" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4ThreeVector_8hh.html" title=" " alt="" coords="171,319,298,345"/>
+<area shape="rect" id="node7" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4Allocator_8hh.html" title=" " alt="" coords="853,244,960,271"/>
+<area shape="rect" id="node13" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4THitsCollection_8hh.html" title=" " alt="" coords="945,169,1090,196"/>
+</map>

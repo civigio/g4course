@@ -1,0 +1,4 @@
+<map id="HadCaloHit" name="HadCaloHit">
+<area shape="rect" id="node1" title="This class stores information of a hit." alt="" coords="5,80,95,107"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4VHit.html" title=" " alt="" coords="17,5,83,32"/>
+</map>

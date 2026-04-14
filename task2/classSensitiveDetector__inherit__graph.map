@@ -1,0 +1,4 @@
+<map id="SensitiveDetector" name="SensitiveDetector">
+<area shape="rect" id="node1" title="Defines sensitve part of detector geometry." alt="" coords="18,80,143,107"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4VSensitiveDetector.html" title=" " alt="" coords="5,5,156,32"/>
+</map>

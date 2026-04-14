@@ -1,0 +1,18 @@
+<map id="DetectorMessenger" name="DetectorMessenger">
+<area shape="rect" id="node1" title="This class provides the user interface to DetectorConstruction." alt="" coords="553,595,688,622"/>
+<area shape="rect" id="node8" href="$classDetectorConstruction.html" title="This mandatory user class defines the geometry." alt="" coords="893,359,1037,386"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UImessenger.html" title=" " alt="" coords="207,488,324,515"/>
+<area shape="rect" id="node3" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UIcmdWithADoubleAndUnit.html" title=" " alt="" coords="165,566,365,592"/>
+<area shape="rect" id="node4" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UIcommand.html" title=" " alt="" coords="5,644,116,671"/>
+<area shape="rect" id="node5" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UIdirectory.html" title=" " alt="" coords="214,618,317,644"/>
+<area shape="rect" id="node6" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UIcmdWithABool.html" title=" " alt="" coords="196,668,335,695"/>
+<area shape="rect" id="node7" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UIcmdWithoutParameter.html" title=" " alt="" coords="174,719,357,746"/>
+<area shape="rect" id="node9" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4VUserDetectorConstruction.html" title=" " alt="" coords="521,15,720,42"/>
+<area shape="rect" id="node10" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4Material.html" title=" " alt="" coords="578,91,663,118"/>
+<area shape="rect" id="node11" title=" " alt="" coords="582,210,659,236"/>
+<area shape="rect" id="node12" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4VPhysicalVolume.html" title=" " alt="" coords="550,306,691,332"/>
+<area shape="rect" id="node13" title=" " alt="" coords="589,356,652,383"/>
+<area shape="rect" id="node14" title=" " alt="" coords="594,407,647,434"/>
+<area shape="rect" id="node15" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4LogicalVolume.html" title=" " alt="" coords="558,458,683,484"/>
+<area shape="rect" id="node16" href="/home/gcividini/MC/CERNtutorial/doxyconfig/clhep.tag$classCLHEP_1_1Hep3Vector.html" title=" " alt="" coords="550,524,691,551"/>
+</map>

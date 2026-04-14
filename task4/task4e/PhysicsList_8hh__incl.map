@@ -1,0 +1,9 @@
+<map id="include/PhysicsList.hh" name="include/PhysicsList.hh">
+<area shape="rect" id="node1" title="Defines mandatory user class PhysicsList." alt="" coords="14,5,166,32"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VUserPhysicsList_8hh.html" title=" " alt="" coords="142,80,303,107"/>
+<area shape="rect" id="node3" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$globals_8hh.html" title=" " alt="" coords="120,304,200,331"/>
+<area shape="rect" id="node4" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4ios_8hh.html" title=" " alt="" coords="219,379,292,405"/>
+<area shape="rect" id="node5" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4ParticleTable_8hh.html" title=" " alt="" coords="24,155,156,181"/>
+<area shape="rect" id="node6" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4ParticleDefinition_8hh.html" title=" " alt="" coords="179,229,332,256"/>
+<area shape="rect" id="node7" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4ProductionCutsTable_8hh.html" title=" " alt="" coords="356,229,534,256"/>
+</map>

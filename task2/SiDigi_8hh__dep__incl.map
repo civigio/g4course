@@ -1,0 +1,11 @@
+<map id="task2a/include/SiDigi.hh" name="task2a/include/SiDigi.hh">
+<area shape="rect" id="node1" title="Defines a digit in the silicon telescope." alt="" coords="478,5,639,32"/>
+<area shape="rect" id="node2" href="$RootSaver_8hh.html" title="Save hits and digits in a ROOT TTree." alt="" coords="230,80,418,107"/>
+<area shape="rect" id="node4" href="$EventAction_8cc.html" title="Implements user class EventAction." alt="" coords="406,155,581,181"/>
+<area shape="rect" id="node5" href="$RootSaver_8cc.html" title="Implements class RootSaver." alt="" coords="5,155,171,181"/>
+<area shape="rect" id="node6" href="$SiDigitizer_8hh.html" title="Defines the digitization process." alt="" coords="531,80,717,107"/>
+<area shape="rect" id="node7" href="$SiDigitizer_8cc.html" title="Implements SiDigitizer class, i.e. the digitization process." alt="" coords="856,155,1019,181"/>
+<area shape="rect" id="node9" href="$SiDigi_8cc.html" title="implements SiDigi detector output class" alt="" coords="792,80,931,107"/>
+<area shape="rect" id="node3" href="$RunAction_8hh.html" title="User&#39;s Run Action." alt="" coords="195,155,381,181"/>
+<area shape="rect" id="node8" href="$SiDigitizerMessenger_8cc.html" title="Implements class DigitizerMessenger." alt="" coords="605,155,832,181"/>
+</map>

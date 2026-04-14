@@ -1,0 +1,8 @@
+<map id="include/HadCaloHit.hh" name="include/HadCaloHit.hh">
+<area shape="rect" id="node1" title="Define user class HadCaloHit." alt="" coords="297,5,448,32"/>
+<area shape="rect" id="node2" href="$HadCaloSensitiveDetector_8hh.html" title="Defines HadCaloSensitiveDetector class." alt="" coords="122,80,293,121"/>
+<area shape="rect" id="node5" href="$Analysis_8cc.html" title=" " alt="" coords="317,87,428,114"/>
+<area shape="rect" id="node6" href="$HadCaloHit_8cc.html" title="Implementation of user class HadCaloHit." alt="" coords="453,87,581,114"/>
+<area shape="rect" id="node3" href="$DetectorConstruction_8cc.html" title="Implements mandatory user class DetectorConstruction." alt="" coords="5,169,188,196"/>
+<area shape="rect" id="node4" href="$HadCaloSensitiveDetector_8cc.html" title="Implements sensitive part of simulation." alt="" coords="212,169,427,196"/>
+</map>

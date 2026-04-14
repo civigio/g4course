@@ -1,0 +1,13 @@
+<map id="task1d/include/DetectorConstruction.hh" name="task1d/include/DetectorConstruction.hh">
+<area shape="rect" id="node1" title="Defines mandatory user class DetectorConstruction." alt="" coords="192,5,441,32"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$globals_8hh.html" title=" " alt="" coords="277,155,357,181"/>
+<area shape="rect" id="node10" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VUserDetectorConstruction_8hh.html" title=" " alt="" coords="209,80,424,107"/>
+<area shape="rect" id="node11" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4ThreeVector_8hh.html" title=" " alt="" coords="448,80,575,107"/>
+<area shape="rect" id="node3" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4ios_8hh.html" title=" " alt="" coords="5,229,79,256"/>
+<area shape="rect" id="node4" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4Types_8hh.html" title=" " alt="" coords="71,304,162,331"/>
+<area shape="rect" id="node5" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4String_8hh.html" title=" " alt="" coords="154,229,245,256"/>
+<area shape="rect" id="node6" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$templates_8hh.html" title=" " alt="" coords="269,229,365,256"/>
+<area shape="rect" id="node7" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4PhysicalConstants_8hh.html" title=" " alt="" coords="389,229,553,256"/>
+<area shape="rect" id="node8" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4SystemOfUnits_8hh.html" title=" " alt="" coords="577,229,723,256"/>
+<area shape="rect" id="node9" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4ExceptionSeverity_8hh.html" title=" " alt="" coords="747,229,905,256"/>
+</map>

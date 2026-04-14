@@ -1,0 +1,13 @@
+<map id="task2a/src/RootSaver.cc" name="task2a/src/RootSaver.cc">
+<area shape="rect" id="node1" title="Implements class RootSaver." alt="" coords="251,5,416,32"/>
+<area shape="rect" id="node2" href="$RootSaver_8hh.html" title="Save hits and digits in a ROOT TTree." alt="" coords="77,80,177,107"/>
+<area shape="rect" id="node4" title=" " alt="" coords="5,155,72,181"/>
+<area shape="rect" id="node5" href="$SiDigi_8hh.html" title="Defines a digit in the silicon telescope." alt="" coords="175,155,249,181"/>
+<area shape="rect" id="node6" href="$SiHit_8hh.html" title="Define user class SiHit." alt="" coords="273,155,341,181"/>
+<area shape="rect" id="node7" title=" " alt="" coords="303,80,364,107"/>
+<area shape="rect" id="node8" title=" " alt="" coords="388,80,457,107"/>
+<area shape="rect" id="node9" title=" " alt="" coords="481,80,551,107"/>
+<area shape="rect" id="node10" title=" " alt="" coords="575,80,647,107"/>
+<area shape="rect" id="node11" title=" " alt="" coords="671,80,737,107"/>
+<area shape="rect" id="node3" title=" " alt="" coords="97,155,151,181"/>
+</map>

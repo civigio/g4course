@@ -1,0 +1,9 @@
+<map id="RunAction" name="RunAction">
+<area shape="rect" id="node1" title="User&#39;s RunAction class This class implements the Run Action The relevant method is." alt="" coords="139,199,222,225"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UserRunAction.html" title=" " alt="" coords="5,109,132,136"/>
+<area shape="rect" id="node3" href="$classEventAction.html" title="User&#39;s EventAction class This class implements the Event Action. The relevant method is." alt="" coords="269,109,361,136"/>
+<area shape="rect" id="node4" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UserEventAction.html" title=" " alt="" coords="489,5,627,32"/>
+<area shape="rect" id="node5" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4String.html" title=" " alt="" coords="279,5,352,32"/>
+<area shape="rect" id="node6" href="$classRootSaver.html" title="Save hits and digits to a ROOT TTree." alt="" coords="155,5,238,32"/>
+<area shape="rect" id="node7" title=" " alt="" coords="411,5,465,32"/>
+</map>

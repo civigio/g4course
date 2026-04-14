@@ -1,0 +1,13 @@
+<map id="task2a/src/SensitiveDetector.cc" name="task2a/src/SensitiveDetector.cc">
+<area shape="rect" id="node1" title="Implements sensitive part of simulation." alt="" coords="194,5,400,32"/>
+<area shape="rect" id="node2" href="$SensitiveDetector_8hh.html" title="Defines SensitiveDetector class." alt="" coords="66,80,208,107"/>
+<area shape="rect" id="node4" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4Step_8hh.html" title=" " alt="" coords="68,304,150,331"/>
+<area shape="rect" id="node6" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4HCofThisEvent_8hh.html" title=" " alt="" coords="174,304,318,331"/>
+<area shape="rect" id="node8" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$Randomize_8hh.html" title=" " alt="" coords="486,80,588,107"/>
+<area shape="rect" id="node9" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4HCtable_8hh.html" title=" " alt="" coords="487,155,590,181"/>
+<area shape="rect" id="node10" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4SDManager_8hh.html" title=" " alt="" coords="286,80,410,107"/>
+<area shape="rect" id="node3" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VSensitiveDetector_8hh.html" title=" " alt="" coords="41,229,209,256"/>
+<area shape="rect" id="node7" href="$SiHit_8hh.html" title="Define user class SiHit." alt="" coords="42,155,110,181"/>
+<area shape="rect" id="node5" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$globals_8hh.html" title=" " alt="" coords="316,379,396,405"/>
+<area shape="rect" id="node11" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4SDStructure_8hh.html" title=" " alt="" coords="284,155,411,181"/>
+</map>

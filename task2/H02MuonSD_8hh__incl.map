@@ -1,0 +1,15 @@
+<map id="task2c/include/H02MuonSD.hh" name="task2c/include/H02MuonSD.hh">
+<area shape="rect" id="node1" title=" " alt="" coords="525,5,726,32"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VSensitiveDetector_8hh.html" title=" " alt="" coords="355,80,523,107"/>
+<area shape="rect" id="node12" href="$H02MuonHit_8hh.html" title=" " alt="" coords="851,80,963,107"/>
+<area shape="rect" id="node3" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VHit_8hh.html" title=" " alt="" coords="787,155,869,181"/>
+<area shape="rect" id="node4" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4Step_8hh.html" title=" " alt="" coords="49,229,132,256"/>
+<area shape="rect" id="node6" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4HCofThisEvent_8hh.html" title=" " alt="" coords="272,155,416,181"/>
+<area shape="rect" id="node8" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VReadOutGeometry_8hh.html" title=" " alt="" coords="25,155,197,181"/>
+<area shape="rect" id="node9" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4TouchableHistory_8hh.html" title=" " alt="" coords="156,229,313,256"/>
+<area shape="rect" id="node10" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4CollectionNameVector_8hh.html" title=" " alt="" coords="440,155,627,181"/>
+<area shape="rect" id="node11" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VSDFilter_8hh.html" title=" " alt="" coords="651,155,763,181"/>
+<area shape="rect" id="node5" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4ThreeVector_8hh.html" title=" " alt="" coords="171,304,298,331"/>
+<area shape="rect" id="node7" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4Allocator_8hh.html" title=" " alt="" coords="853,229,960,256"/>
+<area shape="rect" id="node13" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4THitsCollection_8hh.html" title=" " alt="" coords="945,155,1090,181"/>
+</map>

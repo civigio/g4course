@@ -1,0 +1,7 @@
+<map id="task2a/src/SiDigi.cc" name="task2a/src/SiDigi.cc">
+<area shape="rect" id="node1" title="implements SiDigi detector output class" alt="" coords="118,5,257,32"/>
+<area shape="rect" id="node2" href="$SiDigi_8hh.html" title="Defines a digit in the silicon telescope." alt="" coords="151,80,224,107"/>
+<area shape="rect" id="node3" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VDigi_8hh.html" title=" " alt="" coords="5,155,92,181"/>
+<area shape="rect" id="node4" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4TDigiCollection_8hh.html" title=" " alt="" coords="116,155,259,181"/>
+<area shape="rect" id="node5" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4Allocator_8hh.html" title=" " alt="" coords="189,229,295,256"/>
+</map>

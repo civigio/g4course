@@ -1,0 +1,7 @@
+<map id="task2a/include/SiDigitizerMessenger.hh" name="task2a/include/SiDigitizerMessenger.hh">
+<area shape="rect" id="node1" title="defines class DigitizerMessenger" alt="" coords="311,5,479,47"/>
+<area shape="rect" id="node2" href="$SiDigitizer_8hh.html" title="Defines the digitization process." alt="" coords="237,95,423,121"/>
+<area shape="rect" id="node5" href="$SiDigitizerMessenger_8cc.html" title="Implements class DigitizerMessenger." alt="" coords="391,169,618,196"/>
+<area shape="rect" id="node3" href="$EventAction_8cc.html" title="Implements user class EventAction." alt="" coords="5,169,180,196"/>
+<area shape="rect" id="node4" href="$SiDigitizer_8cc.html" title="Implements SiDigitizer class, i.e. the digitization process." alt="" coords="205,169,367,196"/>
+</map>

@@ -1,0 +1,15 @@
+<map id="SiDigitizerMessenger" name="SiDigitizerMessenger">
+<area shape="rect" id="node1" title=" " alt="" coords="511,343,655,369"/>
+<area shape="rect" id="node7" href="$classSiDigitizer.html" title="Simulation of the digitization process." alt="" coords="824,189,904,216"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UImessenger.html" title=" " alt="" coords="207,273,324,300"/>
+<area shape="rect" id="node3" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UIcmdWithADoubleAndUnit.html" title=" " alt="" coords="165,324,365,351"/>
+<area shape="rect" id="node4" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UIcommand.html" title=" " alt="" coords="5,375,116,401"/>
+<area shape="rect" id="node5" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UIdirectory.html" title=" " alt="" coords="214,375,317,401"/>
+<area shape="rect" id="node6" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UIcmdWithADouble.html" title=" " alt="" coords="189,435,342,461"/>
+<area shape="rect" id="node8" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4VDigitizerModule.html" title=" " alt="" coords="515,5,651,32"/>
+<area shape="rect" id="node9" href="$classNoiseGenerator.html" title="simulates electronic noise This class simulates gaussian noise around 0" alt="" coords="527,119,640,145"/>
+<area shape="rect" id="node10" title=" " alt="" coords="227,119,304,145"/>
+<area shape="rect" id="node13" href="$classMeV2ChargeConverter.html" title="MeV to Q converter." alt="" coords="507,169,660,196"/>
+<area shape="rect" id="node11" href="$classCrosstalkGenerator.html" title="Crosstalk generator." alt="" coords="516,220,651,247"/>
+<area shape="rect" id="node12" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4String.html" title=" " alt="" coords="547,272,620,299"/>
+</map>

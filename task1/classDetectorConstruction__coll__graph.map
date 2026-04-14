@@ -1,0 +1,11 @@
+<map id="DetectorConstruction" name="DetectorConstruction">
+<area shape="rect" id="node1" title="This mandatory user class defines the geometry." alt="" coords="575,281,719,308"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4VUserDetectorConstruction.html" title=" " alt="" coords="167,26,365,53"/>
+<area shape="rect" id="node3" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4Material.html" title=" " alt="" coords="223,185,309,212"/>
+<area shape="rect" id="node4" title=" " alt="" coords="227,377,305,404"/>
+<area shape="rect" id="node5" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4VPhysicalVolume.html" title=" " alt="" coords="195,510,337,537"/>
+<area shape="rect" id="node6" title=" " alt="" coords="239,569,293,596"/>
+<area shape="rect" id="node7" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4LogicalVolume.html" title=" " alt="" coords="203,620,329,646"/>
+<area shape="rect" id="node8" href="/home/gcividini/MC/CERNtutorial/doxyconfig/clhep.tag$classCLHEP_1_1Hep3Vector.html" title=" " alt="" coords="195,722,337,749"/>
+<area shape="rect" id="node9" title=" " alt="" coords="5,722,65,749"/>
+</map>

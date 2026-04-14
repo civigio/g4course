@@ -1,0 +1,16 @@
+<map id="task2a/src/SiDigitizerMessenger.cc" name="task2a/src/SiDigitizerMessenger.cc">
+<area shape="rect" id="node1" title="Implements class DigitizerMessenger." alt="" coords="427,5,654,32"/>
+<area shape="rect" id="node2" href="$SiDigitizerMessenger_8hh.html" title="defines class DigitizerMessenger" alt="" coords="5,155,167,181"/>
+<area shape="rect" id="node5" href="$SiDigitizer_8hh.html" title="Defines the digitization process." alt="" coords="357,80,455,107"/>
+<area shape="rect" id="node11" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4UIdirectory_8hh.html" title=" " alt="" coords="481,80,600,107"/>
+<area shape="rect" id="node13" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4UIcmdWithADouble_8hh.html" title=" " alt="" coords="625,80,795,107"/>
+<area shape="rect" id="node14" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4UIcmdWithADoubleAndUnit_8hh.html" title=" " alt="" coords="820,80,1037,107"/>
+<area shape="rect" id="node3" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$globals_8hh.html" title=" " alt="" coords="183,304,263,331"/>
+<area shape="rect" id="node4" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4UImessenger_8hh.html" title=" " alt="" coords="72,229,207,256"/>
+<area shape="rect" id="node6" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VDigitizerModule_8hh.html" title=" " alt="" coords="231,229,384,256"/>
+<area shape="rect" id="node7" href="$SiDigi_8hh.html" title="Defines a digit in the silicon telescope." alt="" coords="243,155,316,181"/>
+<area shape="rect" id="node8" href="$NoiseGenerator_8hh.html" title="Brief simulates electronic noise." alt="" coords="341,155,471,181"/>
+<area shape="rect" id="node9" href="$MeV2ChargeConverter_8hh.html" title="Converts energy deposit (hits) to charge (digits)." alt="" coords="495,155,666,181"/>
+<area shape="rect" id="node10" href="$CrosstalkGenerator_8hh.html" title="Define crosstalk simulation." alt="" coords="691,155,841,181"/>
+<area shape="rect" id="node12" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4UIcommand_8hh.html" title=" " alt="" coords="865,155,992,181"/>
+</map>

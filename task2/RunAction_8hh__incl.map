@@ -1,0 +1,9 @@
+<map id="task2a/include/RunAction.hh" name="task2a/include/RunAction.hh">
+<area shape="rect" id="node1" title="User&#39;s Run Action." alt="" coords="57,5,244,32"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4UserRunAction_8hh.html" title=" " alt="" coords="5,80,149,107"/>
+<area shape="rect" id="node3" href="$RootSaver_8hh.html" title="Save hits and digits in a ROOT TTree." alt="" coords="174,80,274,107"/>
+<area shape="rect" id="node4" title=" " alt="" coords="63,155,118,181"/>
+<area shape="rect" id="node5" title=" " alt="" coords="143,155,209,181"/>
+<area shape="rect" id="node6" href="$SiDigi_8hh.html" title="Defines a digit in the silicon telescope." alt="" coords="234,155,307,181"/>
+<area shape="rect" id="node7" href="$SiHit_8hh.html" title="Define user class SiHit." alt="" coords="331,155,399,181"/>
+</map>

@@ -1,0 +1,10 @@
+<map id="HadCaloSensitiveDetector" name="HadCaloSensitiveDetector">
+<area shape="rect" id="node1" title="Defines sensitve part of HAD calo detector geometry." alt="" coords="179,288,353,315"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4VSensitiveDetector.html" title=" " alt="" coords="5,191,156,218"/>
+<area shape="rect" id="node3" title=" " alt="" coords="181,184,351,225"/>
+<area shape="rect" id="node4" href="$classHadCaloHit.html" title="This class stores information of a hit." alt="" coords="188,95,277,121"/>
+<area shape="rect" id="node5" title=" " alt="" coords="127,5,181,32"/>
+<area shape="rect" id="node6" title=" " alt="" coords="302,95,419,121"/>
+<area shape="rect" id="node7" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4THitsCollection.html" title=" " alt="" coords="416,191,575,218"/>
+<area shape="rect" id="node8" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4HitsCollection.html" title=" " alt="" coords="451,95,571,121"/>
+</map>

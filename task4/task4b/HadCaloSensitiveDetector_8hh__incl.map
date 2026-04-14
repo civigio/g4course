@@ -1,0 +1,11 @@
+<map id="include/HadCaloSensitiveDetector.hh" name="include/HadCaloSensitiveDetector.hh">
+<area shape="rect" id="node1" title="Defines HadCaloSensitiveDetector class." alt="" coords="332,5,503,47"/>
+<area shape="rect" id="node2" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VSensitiveDetector_8hh.html" title=" " alt="" coords="333,95,501,121"/>
+<area shape="rect" id="node3" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VHit_8hh.html" title=" " alt="" coords="5,169,88,196"/>
+<area shape="rect" id="node4" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4Step_8hh.html" title=" " alt="" coords="220,244,303,271"/>
+<area shape="rect" id="node5" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4HCofThisEvent_8hh.html" title=" " alt="" coords="163,169,307,196"/>
+<area shape="rect" id="node6" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VReadOutGeometry_8hh.html" title=" " alt="" coords="331,169,503,196"/>
+<area shape="rect" id="node7" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4TouchableHistory_8hh.html" title=" " alt="" coords="400,244,557,271"/>
+<area shape="rect" id="node8" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4CollectionNameVector_8hh.html" title=" " alt="" coords="579,169,765,196"/>
+<area shape="rect" id="node9" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VSDFilter_8hh.html" title=" " alt="" coords="789,169,901,196"/>
+</map>

@@ -1,0 +1,12 @@
+<map id="task2a/include/SiHit.hh" name="task2a/include/SiHit.hh">
+<area shape="rect" id="node1" title="Define user class SiHit." alt="" coords="480,5,636,32"/>
+<area shape="rect" id="node2" href="$RootSaver_8hh.html" title="Save hits and digits in a ROOT TTree." alt="" coords="237,87,425,114"/>
+<area shape="rect" id="node4" href="$EventAction_8cc.html" title="Implements user class EventAction." alt="" coords="5,169,180,196"/>
+<area shape="rect" id="node5" href="$RootSaver_8cc.html" title="Implements class RootSaver." alt="" coords="415,169,581,196"/>
+<area shape="rect" id="node6" href="$SensitiveDetector_8hh.html" title="Defines SensitiveDetector class." alt="" coords="536,80,700,121"/>
+<area shape="rect" id="node9" href="$SiDigitizer_8cc.html" title="Implements SiDigitizer class, i.e. the digitization process." alt="" coords="725,87,887,114"/>
+<area shape="rect" id="node10" href="$SiHit_8cc.html" title="Implementation of user class SiHit." alt="" coords="911,87,1045,114"/>
+<area shape="rect" id="node3" href="$RunAction_8hh.html" title="User&#39;s Run Action." alt="" coords="205,169,391,196"/>
+<area shape="rect" id="node7" href="$task2a_2src_2DetectorConstruction_8cc.html" title="Implements mandatory user class DetectorConstruction." alt="" coords="837,169,1063,196"/>
+<area shape="rect" id="node8" href="$SensitiveDetector_8cc.html" title="Implements sensitive part of simulation." alt="" coords="605,169,812,196"/>
+</map>

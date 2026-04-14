@@ -1,0 +1,7 @@
+<map id="task2a/include/RootSaver.hh" name="task2a/include/RootSaver.hh">
+<area shape="rect" id="node1" title="Save hits and digits in a ROOT TTree." alt="" coords="210,5,398,32"/>
+<area shape="rect" id="node2" href="$RunAction_8hh.html" title="User&#39;s Run Action." alt="" coords="5,80,192,107"/>
+<area shape="rect" id="node4" href="$EventAction_8cc.html" title="Implements user class EventAction." alt="" coords="217,80,391,107"/>
+<area shape="rect" id="node5" href="$RootSaver_8cc.html" title="Implements class RootSaver." alt="" coords="416,80,581,107"/>
+<area shape="rect" id="node3" href="$RunAction_8cc.html" title="Implements user class RunAction." alt="" coords="17,155,181,181"/>
+</map>

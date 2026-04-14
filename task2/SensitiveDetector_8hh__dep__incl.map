@@ -1,0 +1,5 @@
+<map id="task2a/include/SensitiveDetector.hh" name="task2a/include/SensitiveDetector.hh">
+<area shape="rect" id="node1" title="Defines SensitiveDetector class." alt="" coords="157,5,321,47"/>
+<area shape="rect" id="node2" href="$task2a_2src_2DetectorConstruction_8cc.html" title="Implements mandatory user class DetectorConstruction." alt="" coords="5,95,232,121"/>
+<area shape="rect" id="node3" href="$SensitiveDetector_8cc.html" title="Implements sensitive part of simulation." alt="" coords="257,95,463,121"/>
+</map>

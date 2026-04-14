@@ -1,0 +1,10 @@
+<map id="task2a/include/MeV2ChargeConverter.hh" name="task2a/include/MeV2ChargeConverter.hh">
+<area shape="rect" id="node1" title="Converts energy deposit (hits) to charge (digits)." alt="" coords="479,5,664,47"/>
+<area shape="rect" id="node2" href="$EventAction_8hh.html" title="User&#39;s EventAction." alt="" coords="182,95,379,121"/>
+<area shape="rect" id="node5" href="$SiDigitizer_8hh.html" title="Defines the digitization process." alt="" coords="413,95,599,121"/>
+<area shape="rect" id="node6" href="$SiDigitizer_8cc.html" title="Implements SiDigitizer class, i.e. the digitization process." alt="" coords="643,169,806,196"/>
+<area shape="rect" id="node8" href="$MeV2ChargeConverter_8cc.html" title="Converter class MeV2ChargeConverter implementation." alt="" coords="674,95,909,121"/>
+<area shape="rect" id="node3" href="$EventAction_8cc.html" title="Implements user class EventAction." alt="" coords="193,169,368,196"/>
+<area shape="rect" id="node4" href="$RunAction_8cc.html" title="Implements user class RunAction." alt="" coords="5,169,169,196"/>
+<area shape="rect" id="node7" href="$SiDigitizerMessenger_8cc.html" title="Implements class DigitizerMessenger." alt="" coords="393,169,619,196"/>
+</map>

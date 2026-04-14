@@ -1,0 +1,10 @@
+<map id="src/HadCaloHit.cc" name="src/HadCaloHit.cc">
+<area shape="rect" id="node1" title="Implementation of user class HadCaloHit." alt="" coords="157,5,285,32"/>
+<area shape="rect" id="node2" href="$HadCaloHit_8hh.html" title="Define user class HadCaloHit." alt="" coords="100,80,207,107"/>
+<area shape="rect" id="node7" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4UnitsTable_8hh.html" title=" " alt="" coords="271,80,390,107"/>
+<area shape="rect" id="node3" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VHit_8hh.html" title=" " alt="" coords="211,155,293,181"/>
+<area shape="rect" id="node5" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4Allocator_8hh.html" title=" " alt="" coords="5,229,112,256"/>
+<area shape="rect" id="node6" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4THitsCollection_8hh.html" title=" " alt="" coords="41,155,186,181"/>
+<area shape="rect" id="node4" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$globals_8hh.html" title=" " alt="" coords="251,229,331,256"/>
+<area shape="rect" id="node8" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4ThreeVector_8hh.html" title=" " alt="" coords="369,155,495,181"/>
+</map>

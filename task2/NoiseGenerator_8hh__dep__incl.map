@@ -1,0 +1,10 @@
+<map id="task2a/include/NoiseGenerator.hh" name="task2a/include/NoiseGenerator.hh">
+<area shape="rect" id="node1" title="Brief simulates electronic noise." alt="" coords="462,5,681,32"/>
+<area shape="rect" id="node2" href="$EventAction_8hh.html" title="User&#39;s EventAction." alt="" coords="182,80,379,107"/>
+<area shape="rect" id="node5" href="$SiDigitizer_8hh.html" title="Defines the digitization process." alt="" coords="413,80,599,107"/>
+<area shape="rect" id="node6" href="$SiDigitizer_8cc.html" title="Implements SiDigitizer class, i.e. the digitization process." alt="" coords="643,155,806,181"/>
+<area shape="rect" id="node8" href="$NoiseGenerator_8cc.html" title="Implements class NoiseGenerator for electronic noise simulation." alt="" coords="674,80,869,107"/>
+<area shape="rect" id="node3" href="$EventAction_8cc.html" title="Implements user class EventAction." alt="" coords="193,155,368,181"/>
+<area shape="rect" id="node4" href="$RunAction_8cc.html" title="Implements user class RunAction." alt="" coords="5,155,169,181"/>
+<area shape="rect" id="node7" href="$SiDigitizerMessenger_8cc.html" title="Implements class DigitizerMessenger." alt="" coords="393,155,619,181"/>
+</map>

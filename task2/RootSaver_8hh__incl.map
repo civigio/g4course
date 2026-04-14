@@ -1,0 +1,13 @@
+<map id="task2a/include/RootSaver.hh" name="task2a/include/RootSaver.hh">
+<area shape="rect" id="node1" title="Save hits and digits in a ROOT TTree." alt="" coords="100,5,288,32"/>
+<area shape="rect" id="node2" title=" " alt="" coords="35,80,89,107"/>
+<area shape="rect" id="node3" title=" " alt="" coords="114,80,181,107"/>
+<area shape="rect" id="node4" href="$SiDigi_8hh.html" title="Defines a digit in the silicon telescope." alt="" coords="205,80,279,107"/>
+<area shape="rect" id="node8" href="$SiHit_8hh.html" title="Define user class SiHit." alt="" coords="392,80,460,107"/>
+<area shape="rect" id="node5" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VDigi_8hh.html" title=" " alt="" coords="5,155,92,181"/>
+<area shape="rect" id="node6" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4TDigiCollection_8hh.html" title=" " alt="" coords="116,155,259,181"/>
+<area shape="rect" id="node7" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4Allocator_8hh.html" title=" " alt="" coords="269,229,375,256"/>
+<area shape="rect" id="node9" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4VHit_8hh.html" title=" " alt="" coords="385,155,467,181"/>
+<area shape="rect" id="node10" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4ThreeVector_8hh.html" title=" " alt="" coords="492,155,619,181"/>
+<area shape="rect" id="node11" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$G4THitsCollection_8hh.html" title=" " alt="" coords="643,155,788,181"/>
+</map>

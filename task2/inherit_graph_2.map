@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" href="/home/gcividini/MC/CERNtutorial/doxyconfig/geant4_short.tag$classG4UImessenger.html" title=" " alt="" coords="5,81,123,108"/>
+<area shape="rect" id="node2" href="$classDetectorMessenger.html" title="This class provides the user interface to DetectorConstruction." alt="" coords="212,5,347,32"/>
+<area shape="rect" id="node3" href="$classH02PrimaryGeneratorMessenger.html" title=" " alt="" coords="174,56,385,83"/>
+<area shape="rect" id="node4" href="$classHepMCG4AsciiReaderMessenger.html" title=" " alt="" coords="171,107,388,133"/>
+<area shape="rect" id="node5" href="$classSiDigitizerMessenger.html" title=" " alt="" coords="207,157,351,184"/>
+</map>
